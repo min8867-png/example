@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>식품의약품안전처 | 국민 안전 정보 포털</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 정부 공식 누리집 상단 배너 -->
+  <div class="gov-banner">
+    <div class="container gov-banner-inner">
+      <span class="gov-flag" aria-hidden="true">🇰🇷</span>
+      <span>이 누리집은 대한민국 식품의약품안전처 주요 업무 안내 포털입니다.</span>
+    </div>
+  </div>
+
+  <!-- 헤더 및 내비게이션 -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <div class="brand-mark" aria-hidden="true">MFDS</div>
+        <div class="brand-text">
+          <strong>식품의약품안전처</strong>
+          <span>Ministry of Food and Drug Safety</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="주요 메뉴">
+        <a href="#duties">주요업무</a>
+        <a href="#alerts">안전·회수정보</a>
+        <a href="#citizen">국민소통·민원</a>
+        <a href="#faq">자주묻는질문</a>
+      </nav>
+
+      <div class="header-search">
+        <label for="globalSearch" class="sr-only">업무 및 안전정보 검색</label>
+        <input id="globalSearch" type="search" placeholder="예: HACCP, 신약 허가, 1399..." />
+        <button type="button" id="searchBtn">검색</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 히어로 섹션 -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-badge">국민 안심 · 과학 기반 규제혁신</span>
+          <h1>안심이 기준이 되는 세상,<br />식약처가 함께합니다</h1>
+          <p>
+            식품, 의약품, 의료기기, 화장품부터 마약류 안전관리까지—
+            국민의 일상 속 건강과 안전을 지키는 식품의약품안전처의 핵심 업무를 한눈에 확인하세요.
+          </p>
+          <div class="hero-actions">
+            <a href="#duties" class="btn btn-primary">주요업무 살펴보기</a>
+            <a href="#alerts" class="btn btn-outline">위해정보 확인하기</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-illustration" aria-hidden="true">
+            <svg viewBox="0 0 420 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="12" y="14" width="396" height="192" rx="20" fill="rgba(255,255,255,0.10)" stroke="rgba(255,255,255,0.22)" />
+              <!-- 중앙 방패 (식약처 안전 수호) -->
+              <path d="M210 38L266 60V108C266 146 242 174 210 186C178 174 154 146 154 108V60L210 38Z" fill="url(#shieldGrad)" stroke="#FFFFFF" stroke-width="3"/>
+              <path d="M192 108L204 120L230 92" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+              <!-- 좌측: 식품 안전 (사과/잎사귀) -->
+              <circle cx="88" cy="110" r="38" fill="rgba(0,168,143,0.28)" stroke="rgba(255,255,255,0.45)" stroke-width="2"/>
+              <path d="M88 86C96 86 102 92 102 102C102 118 94 130 88 130C82 130 74 118 74 102C74 92 80 86 88 86Z" fill="#7FFFD4"/>
+              <path d="M88 86C88 78 94 74 100 74" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+              <text x="88" y="166" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="600">식품 안전</text>
+              <!-- 우측: 의약품·의료기기 (십자/캡슐) -->
+              <circle cx="332" cy="110" r="38" fill="rgba(0,91,172,0.35)" stroke="rgba(255,255,255,0.45)" stroke-width="2"/>
+              <rect x="325" y="88" width="14" height="44" rx="4" fill="#90CDF4"/>
+              <rect x="310" y="103" width="44" height="14" rx="4" fill="#90CDF4"/>
+              <text x="332" y="166" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="600">의약·의료기기</text>
+              <defs>
+                <linearGradient id="shieldGrad" x1="154" y1="38" x2="266" y2="186" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#00A88F"/>
+                  <stop offset="1" stop-color="#005BAC"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+
+          <div class="hero-quick-panel" aria-label="자주 찾는 국민 서비스">
+          <h2>자주 찾는 서비스</h2>
+          <div class="quick-links">
+            <a href="#citizen" class="quick-card">
+              <span class="quick-icon">📞</span>
+              <div>
+                <strong>1399 불량식품 신고</strong>
+                <small>유통기한 경과·이물 발견 즉시 신고</small>
+              </div>
+            </a>
+            <a href="#alerts" class="quick-card">
+              <span class="quick-icon">🚨</span>
+              <div>
+                <strong>회수·판매중지 알림</strong>
+                <small>식품·의약품 위해정보 실시간 확인</small>
+              </div>
+            </a>
+            <a href="#duties" class="quick-card">
+              <span class="quick-icon">💊</span>
+              <div>
+                <strong>의약품·의료기기 허가</strong>
+                <small>신속심사 및 안전성 정보 안내</small>
+              </div>
+            </a>
+            <a href="#citizen" class="quick-card">
+              <span class="quick-icon">📝</span>
+              <div>
+                <strong>국민청원 안전검사제</strong>
+                <small>국민이 직접 요청하는 안전 검사</small>
+              </div>
+            </a>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 핵심 지표 요약 -->
+    <section class="stats-bar" aria-label="식약처 주요 성과">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <strong>24시간</strong>
+          <span>수입식품 통관·위해정보 모니터링</span>
+        </div>
+        <div class="stat-item">
+          <strong>5대 분야</strong>
+          <span>식품·의약품·의료기기·화장품·마약류</span>
+        </div>
+        <div class="stat-item">
+          <strong>1399</strong>
+          <span>부정·불량식품 통합신고센터</span>
+        </div>
+        <div class="stat-item">
+          <strong>1577-1255</strong>
+          <span>식약처 종합상담센터</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 주요 업무 소개 -->
+    <section id="duties" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">CORE DUTIES</span>
+            <h2>식약처 5대 핵심 업무</h2>
+            <p>분야별 탭을 선택하여 국민 생활과 밀접한 식약처의 역할을 자세히 확인해 보세요.</p>
+          </div>
+        </div>
+
+        <div class="duty-tabs" role="tablist" aria-label="주요 업무 분야">
+          <button class="tab-btn active" role="tab" aria-selected="true" data-category="all">전체 보기</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-category="food">식품 안전</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-category="drug">의약품·바이오</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-category="device">의료기기</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-category="cosmetic">화장품·위생</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-category="narcotics">마약류 관리</button>
+        </div>
+
+        <div id="dutyGrid" class="duty-grid">
+          <!-- JS로 렌더링 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 안전·회수 정보 -->
+    <section id="alerts" class="section section-alt">
+      <div class="container">
+        <div class="section-header alerts-header">
+          <div>
+            <span class="section-eyebrow">SAFETY ALERTS</span>
+            <h2>주요 안전·회수 정보</h2>
+            <p>국민 건강을 위해 신속히 알리는 최신 안전성 서한 및 회수·판매중지 안내입니다.</p>
+          </div>
+          <div class="alert-filters">
+            <button class="filter-chip active" data-alert-filter="all">전체</button>
+            <button class="filter-chip" data-alert-filter="식품">식품</button>
+            <button class="filter-chip" data-alert-filter="의약품">의약품</button>
+            <button class="filter-chip" data-alert-filter="의료기기">의료기기</button>
+          </div>
+        </div>
+
+        <div id="alertList" class="alert-list">
+          <!-- JS로 렌더링 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 국민 소통 및 민원 안내 -->
+    <section id="citizen" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">CITIZEN SERVICES</span>
+          <h2>국민 참여 및 민원 안내</h2>
+          <p>국민의 목소리를 정책에 반영하고, 불편 사항을 신속하게 해결합니다.</p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="service-badge">신고·제보</div>
+            <h3>부정·불량식품 통합신고 (1399)</h3>
+            <p>이물 혼입, 유통기한 변조, 무허가 제조 등 불량식품 발견 시 국번 없이 1399로 즉시 신고할 수 있습니다.</p>
+            <ul>
+              <li>운영시간: 평일 09:00 ~ 18:00 (온라인 24시간)</li>
+              <li>처리절차: 접수 → 현장조사 → 행정처분 및 결과 통보</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-badge">국민참여</div>
+            <h3>국민청원 안전검사제</h3>
+            <p>국민이 불안해하는 식품·의약품·생활용품을 직접 청원하면, 식약처가 수거·검사를 실시하고 결과를 투명하게 공개합니다.</p>
+            <ul>
+              <li>대상: 유통 중인 식품, 건강기능식품, 화장품 등</li>
+              <li>특징: 추천 수 기준 충족 시 즉시 검사 착수</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-badge">피해구제</div>
+            <h3>의약품 부작용 피해구제</h3>
+            <p>정상적인 의약품 사용에도 불구하고 발생한 예기치 못한 중대한 부작용에 대해 진료비·장애일시보상금 등을 지원합니다.</p>
+            <ul>
+              <li>대상: 사망, 장애, 입원진료 등 중대 피해</li>
+              <li>상담: 한국의약품안전관리원 (1644-6223)</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 자주 묻는 질문 -->
+    <section id="faq" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">FAQ</span>
+          <h2>자주 묻는 질문</h2>
+          <p>국민 여러분이 자주 문의하시는 식약처 업무 관련 핵심 질문과 답변입니다.</p>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Q. HACCP(해썹) 인증 마크는 무엇을 의미하나요?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>HACCP(식품안전관리인증기준)은 원료 생산부터 제조·가공·보관·유통까지 전 과정에서 발생할 수 있는 위해요소를 사전에 분석하고 예방·관리하는 과학적인 위생관리 시스템입니다.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Q. 해외 직구 식품이나 의약품도 안전 검사를 하나요?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>식약처는 해외직구 식품에 대해 상시 구매·검사를 실시하여 위해성분이 검출된 제품의 국내 반입을 차단하고, '식품안전나라'를 통해 위해식품 목록을 공개하고 있습니다.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Q. 유통기한과 소비기한의 차이는 무엇인가요?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>유통기한은 '판매가 허용되는 기한'인 반면, 소비기한은 표시된 보관 조건을 준수했을 때 '섭취해도 안전에 이상이 없는 기한'을 의미합니다. 소비기한 도입으로 불필요한 식품 폐기를 줄일 수 있습니다.</p>
+            </div>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">식품의약품안전처 (MFDS)</div>
+        <p class="footer-addr">
+          (28159) 충청북도 청주시 흥덕구 오송읍 오송생명2로 187<br />
+          종합상담센터: 1577-1255 | 부정·불량식품 신고: 1399
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="#duties">주요업무</a>
+        <a href="#alerts">안전정보</a>
+        <a href="#citizen">국민소통</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© Ministry of Food and Drug Safety. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <!-- 상세 정보 모달 -->
+  <div id="detailModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-dialog">
+      <button class="modal-close" id="modalClose" aria-label="닫기">✕</button>
+      <span class="modal-tag" id="modalTag"></span>
+      <h3 id="modalTitle"></h3>
+      <p id="modalBody"></p>
+      <div class="modal-meta" id="modalMeta"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
